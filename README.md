@@ -11,7 +11,7 @@ Kod demonstracyjny redukcji równoległej w CUDA (`V0`–`V4`), testu Occupancy 
 ## Pliki
 
 - `reduction_bench.cu` – benchmark 5 wersji redukcji tablicy `float` (64 MB) oraz test Occupancy dla `V4` (`BlockSize`: 32–1024). Generuje `results.csv` i `occupancy.csv`.
-- `reduction_redux_compute.cu` – mikrobenchmark compute-bound dla redukcji `unsigned int` w osnowie (`__shfl_down_sync` i `__reduce_add_sync`).
+- `reduction_redux_compute.cu` – mały benchmark compute-bound dla redukcji `unsigned int` w osnowie (`__shfl_down_sync` i `__reduce_add_sync`). Zadziałą tylko dla sm_89 i nowszych.
 - `plot1.py`, `plot2.py` – generowanie wykresów z plików CSV.
 
 ## Kompilacja (NVIDIA L4, `sm_89`)
