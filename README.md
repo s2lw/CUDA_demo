@@ -27,6 +27,7 @@ Dla innej karty graficznej należy zmienić parametr `-arch` (np. `sm_80`, `sm_8
 
 ```bash
 ./reduction_bench
-python3 plot.py
+python3 plot1.py
+python3 plot2.py
 ./reduction_redux_compute
 ```
